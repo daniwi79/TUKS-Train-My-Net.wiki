@@ -6,4 +6,6 @@ Every (every) week we get together for three hours on a Friday afternoon on the 
 
 ## Who can attend
 
-These sessions are open to curious and interested learners of the University of Pretoria. Just bring your laptop, e-mail Nico Wilke <nico.wilke@up.ac.za> your details, discipline and cellphone number and he will add you to the WhatsApp group used to schedule these sessions. One request to attend these sessions - at some point you MUST contribute to make sure we have sustainable and relevant sessions. 
+These sessions are open to curious and interested learners of the University of Pretoria. Just bring your laptop, e-mail Nico Wilke <nico.wilke@up.ac.za> your details, discipline and cellphone number and he will add you to the WhatsApp group used to schedule these sessions. 
+
+There is only ONE RULE to attend these sessions - at some point you MUST CONTRIBUTE to make sure we have sustainable and relevant sessions. 
