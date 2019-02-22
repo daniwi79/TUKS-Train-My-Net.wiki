@@ -2,7 +2,7 @@
 [AlphaFold: Using AI for scientific discovery](https://deepmind.com/blog/alphafold)
 
 # Foundation
-
+[Deviating from the Mean: The Declining Significance of Significance](https://journals.sagepub.com/doi/abs/10.1177/0022427894031004005)
 
 # Beginner
 [YOLO object detection with OpenCV](https://www.pyimagesearch.com/2018/11/12/yolo-object-detection-with-opencv)
