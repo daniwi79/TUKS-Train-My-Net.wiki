@@ -6,6 +6,7 @@
 # Beginner
 
 # Intermediate
+[Learning Concepts With Energy Functions](https://blog.openai.com/learning-concepts-with-energy-functions)
 
 # Advanced
 [Spherical CNN](https://openreview.net/pdf?id=Hkbd5xZRb)
