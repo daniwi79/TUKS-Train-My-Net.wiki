@@ -6,7 +6,7 @@ Every (every) week we get together for three hours on a Friday afternoon on the 
 
 ## Who can attend
 
-Any one interested in Learning, whether it is Statistical, Machine and Deep!
+Any one interested in Learning, whether it is Statistical, Machine or Deep!
 
 These sessions are open to curious and interested learners of the University of Pretoria. Just bring your laptop, e-mail Nico Wilke @<trainmynet@gmail.com> your details, discipline and cellphone number and he will add you to the WhatsApp group used to schedule these sessions. 
 
