@@ -11,7 +11,7 @@
 # Advanced
 [Deep Learning - The Straight Dope](https://gluon.mxnet.io/)
 
-# Frameworks
+# Frameworks (Order of Accessibility)
 [SciKit Learn](https://scikit-learn.org/stable/)
 
 [PyTorch](https://pytorch.org/)
