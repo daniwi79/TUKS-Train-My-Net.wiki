@@ -2,6 +2,8 @@
 [AlphaFold: Using AI for scientific discovery](https://deepmind.com/blog/alphafold)
 
 # Foundation
+[A Few Useful Things to Know about Machine Learning](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf)
+
 [Deviating from the Mean: The Declining Significance of Significance](https://journals.sagepub.com/doi/abs/10.1177/0022427894031004005)
 
 # Beginner
