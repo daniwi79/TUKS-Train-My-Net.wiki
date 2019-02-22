@@ -10,3 +10,9 @@
 
 # Advanced
 [Deep Learning - The Straight Dope](https://gluon.mxnet.io/)
+
+# Frameworks
+[SciKit Learn](https://scikit-learn.org/stable/)
+[PyTorch](https://pytorch.org/)
+[Tensorflow](https://www.tensorflow.org/)
+[MXNet](https://github.com/apache/incubator-mxnet)
