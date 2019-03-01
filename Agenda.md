@@ -12,4 +12,4 @@
 
 2. [A tutorial on statistical-learning for scientific data processing¶](https://scikit-learn.org/stable/tutorial/index.html)
 
-3. Discussion Video [This Fools Your Vision](https://www.youtube.com/watch?v=AbxPbfODGcs)
+3. Discussion Video: [This Fools Your Vision](https://www.youtube.com/watch?v=AbxPbfODGcs)
