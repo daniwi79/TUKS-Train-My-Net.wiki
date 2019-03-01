@@ -17,10 +17,37 @@
 4. Next Meeting
 
 ## 8 March 2019
-1. 
+1. TBA
 
-2.
+2. TBA
 
-3.
+3. TBA
 
-4.
+4. TBA
+
+## 15 March 2019
+1. TBA
+
+2. TBA
+
+3. TBA
+
+4. TBA
+
+## 22 March 2019
+1. TBA
+
+2. TBA
+
+3. TBA
+
+4. TBA
+
+## 30 March 2019
+1. TBA
+
+2. TBA
+
+3. TBA
+
+4. TBA
