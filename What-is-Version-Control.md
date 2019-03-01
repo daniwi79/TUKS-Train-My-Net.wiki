@@ -6,6 +6,8 @@ Git is software that helps you keep track of these changes without having to mak
 
 Impact for science: when writing a paper you can use Git to keep a version of the Net or code used to generate the results for a paper, even though later on the same code in the same directory has been changed.
 
+Essentially Git allows you to make daring changes to your code without the risk of getting your previous version back.
+
 ## Video links:
 
 [Introduction - Git and GitHub for Poets](https://www.youtube.com/watch?v=BCQHnlnPusY)
