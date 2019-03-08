@@ -17,13 +17,7 @@
 4. Next Meeting
 
 ## 8 March 2019
-1. TBA
-
-2. TBA
-
-3. TBA
-
-4. TBA
+1. Classification of Iris Dataset playground using various classifiers.
 
 ## 15 March 2019
 1. TBA
