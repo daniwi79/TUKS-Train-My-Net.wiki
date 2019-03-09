@@ -17,31 +17,13 @@
 4. Next Meeting
 
 ## 8 March 2019
-1. Classification of Iris Dataset playground using various classifiers.
+1. Classification challenge of the Iris Dataset playground using various classifiers <sklearn.datasets.load_iris()>
 
 ## 15 March 2019
-1. TBA
-
-2. TBA
-
-3. TBA
-
-4. TBA
+No session as most students write test week
 
 ## 22 March 2019
-1. TBA
-
-2. TBA
-
-3. TBA
-
-4. TBA
+No session due to public holiday
 
 ## 30 March 2019
-1. TBA
-
-2. TBA
-
-3. TBA
-
-4. TBA
+1. Regression challenge of the Boston house-prices dataset using various regression approaches <sklearn.datasets.load_boston()>
