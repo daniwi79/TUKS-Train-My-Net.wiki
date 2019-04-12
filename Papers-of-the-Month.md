@@ -1,5 +1,7 @@
 # Research Frontiers
 [AlphaFold: Using AI for scientific discovery](https://deepmind.com/blog/alphafold)
+[Black Hole](https://in.mashable.com/science/2918/explained-the-tech-behind-how-the-historic-black-hole-image)
+[Dr Bouman's Black Hole Talk](https://www.ted.com/talks/katie_bouman_what_does_a_black_hole_look_like?language=en)
 
 # Foundation
 [A Few Useful Things to Know about Machine Learning](https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf)
