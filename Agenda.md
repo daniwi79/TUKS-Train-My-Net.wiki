@@ -37,5 +37,5 @@ sklearn.datasets.load_boston()
 2. What are CNNs <https://medium.com/technologymadeeasy/the-best-explanation-of-convolutional-neural-networks-on-the-internet-fbb8b1ad5df8> 
 
 ## 12 April 2019
-1. It is TIME<https://towardsdatascience.com/an-introduction-on-time-series-forecasting-with-simple-neura-networks-lstm-f788390915b>
+1. It is TIME <https://towardsdatascience.com/an-introduction-on-time-series-forecasting-with-simple-neura-networks-lstm-f788390915b>
 2. It is TIME we extend our CNN discussion <https://blog.goodaudience.com/introduction-to-1d-convolutional-neural-networks-in-keras-for-time-sequences-3a7ff801a2cf>
