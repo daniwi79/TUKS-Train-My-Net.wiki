@@ -39,3 +39,4 @@ sklearn.datasets.load_boston()
 ## 12 April 2019
 1. [It is TIME](https://towardsdatascience.com/an-introduction-on-time-series-forecasting-with-simple-neura-networks-lstm-f788390915b)
 2. [It is TIME we extend our CNN discussion](https://blog.goodaudience.com/introduction-to-1d-convolutional-neural-networks-in-keras-for-time-sequences-3a7ff801a2cf)
+3. Deep Learning Indaba - Last Day for Registration (http://www.deeplearningindaba.com)
