@@ -34,4 +34,5 @@ sklearn.datasets.load_boston()
 
 ## 7 April 2019
 1. Getting Started With Google Colab <https://towardsdatascience.com/getting-started-with-google-colab-f2fff97f594c>
-2. Setting up your first CNN in Pytorch <https://nextjournal.com/gkoehler/pytorch-mnist>
+2. What are CNNs <https://medium.com/technologymadeeasy/the-best-explanation-of-convolutional-neural-networks-on-the-internet-fbb8b1ad5df8> 
+3. Setting up your first CNN <https://nextjournal.com/gkoehler/pytorch-mnist>
