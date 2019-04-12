@@ -31,3 +31,7 @@ No session due to public holiday
 1. Regression challenge of the Boston house-prices dataset using various regression approaches 
 
 sklearn.datasets.load_boston()
+
+## 7 April 2019
+1. Getting Started With Google Colab <https://towardsdatascience.com/getting-started-with-google-colab-f2fff97f594c>
+2. https://nextjournal.com/gkoehler/pytorch-mnist  
